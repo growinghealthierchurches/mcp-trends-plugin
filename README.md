@@ -1,6 +1,6 @@
 # Growing Healthier Churches
 
-<!-- Created: 2026-12-17 13:30 (Australia/Brisbane). -->
+<!-- Created: 2026-12-17 13:30 (Australia/Brisbane). Revised: 2026-12-17 22:55 (skill names). -->
 
 Helps pastors and church leaders see how their church is going, using weekly records from their church management system through the Growing Healthier Churches (GHC Trends) connector.
 
@@ -8,10 +8,10 @@ Helps pastors and church leaders see how their church is going, using weekly rec
 
 The plugin connects the GHC Trends server and adds four skills:
 
-- **start-here**: welcomes a new user and offers a short menu of plain questions.
-- **analyse-service-attendance**: are more or fewer people coming, compared with the previous quarter.
-- **assess-church-health**: new people, connection into groups and serving, membership and loss over the past year.
-- **visitor-integration-report**: how well newcomers are welcomed and connected, with three suggested actions.
+- **ghc-start-here**: welcomes a new user and offers a short menu of plain questions.
+- **ghc-service-attendance**: are more or fewer people coming, compared with the previous quarter.
+- **ghc-church-health**: new people, connection into groups and serving, membership and loss over the past year.
+- **ghc-visitor-report**: how well newcomers are welcomed and connected, with three suggested actions.
 
 Each analysis starts with what is going well, then what needs attention, in plain language. Comparisons with other churches are context, not a score.
 
