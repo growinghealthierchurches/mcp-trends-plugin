@@ -1,8 +1,8 @@
 ---
 name: visitor-integration-report
-description: Write a short report on how well a church welcomes and integrates new people from GHC Trends data: overall health, trend against last quarter and the same quarter last year, and three actions.
+description: "Write a short report on how well a church welcomes and integrates new people from GHC Trends data: overall health, trend against last quarter and the same quarter last year, and three actions."
 ---
-<!-- Created: 2026-12-17 00:55 (Australia/Brisbane). Revised: 2026-12-17 12:40. Mirrors the visitor_integration_report prompt in the GHC Trends MCP server. -->
+<!-- Created: 2026-12-17 00:55 (Australia/Brisbane). Revised: 2026-12-17 12:40. Mirrors the visitor_integration_report prompt in the GHC Trends MCP server. Description quoted 2026-12-17 18:30. -->
 
 # Visitor and integration report
 
