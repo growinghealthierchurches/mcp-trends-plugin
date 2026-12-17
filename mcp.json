@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ghc-trends": {
+      "type": "http",
+      "url": "https://ghc-mcp-server-for-trends.web.app/mcp"
+    }
+  }
+}
