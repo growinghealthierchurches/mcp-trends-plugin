@@ -9,7 +9,7 @@
   },
   "homepage": "https://growinghealthierchurches.com",
   "keywords": ["church health", "church metrics", "attendance", "pastors", "church trends"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://growinghealthierchurches.com",
   "supportUrl": "https://growinghealthierchurches.com/support/",
   "privacyPolicyUrl": "https://growinghealthierchurches.com/privacy-policy/",
