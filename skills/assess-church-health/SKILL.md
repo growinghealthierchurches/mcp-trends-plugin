@@ -1,8 +1,8 @@
 ---
 name: assess-church-health
-description: Assess a church's health over the past year (52 weeks) from GHC Trends data: new people, connection into groups, serving and membership, speed of integration and loss. Use for a church health assessment.
+description: "Assess a church's health over the past year (52 weeks) from GHC Trends data: new people, connection into groups, serving and membership, speed of integration and loss. Use for a church health assessment."
 ---
-<!-- Created: 2026-12-17 00:55 (Australia/Brisbane). Revised: 2026-12-17 12:40. Mirrors the assess_church_health prompt in the GHC Trends MCP server. -->
+<!-- Created: 2026-12-17 00:55 (Australia/Brisbane). Revised: 2026-12-17 12:40. Mirrors the assess_church_health prompt in the GHC Trends MCP server. Description quoted 2026-12-17 18:30. -->
 
 # Assess church health
 
