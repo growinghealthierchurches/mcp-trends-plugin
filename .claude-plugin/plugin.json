@@ -1,0 +1,17 @@
+{
+  "name": "ghc-trends",
+  "displayName": "Growing Healthier Churches",
+  "version": "1.1.0",
+  "description": "Plain-language views of a church's health data for pastors and church leaders: attendance over the past quarter, health over the past year, and how well newcomers are welcomed and connected.",
+  "author": {
+    "name": "Growing Healthier Churches",
+    "url": "https://growinghealthierchurches.com"
+  },
+  "homepage": "https://growinghealthierchurches.com",
+  "keywords": ["church health", "church metrics", "attendance", "pastors", "church trends"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://growinghealthierchurches.com",
+  "supportUrl": "https://growinghealthierchurches.com/support/",
+  "privacyPolicyUrl": "https://growinghealthierchurches.com/privacy-policy/",
+  "termsOfServiceUrl": "https://growinghealthierchurches.com/terms-conditions/"
+}
