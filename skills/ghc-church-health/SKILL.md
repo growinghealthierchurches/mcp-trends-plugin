@@ -2,7 +2,7 @@
 name: ghc-church-health
 description: "Assess a church's health over the past year (52 weeks) from GHC Trends data: new people, connection into groups, serving and membership, speed of integration and loss. Use for a church health assessment."
 ---
-<!-- Created: 2026-12-17 00:55 (Australia/Brisbane). Revised: 2026-12-17 12:40. Mirrors the assess_church_health prompt in the GHC Trends MCP server. Description quoted 2026-12-17 18:30. Renamed with ghc- prefix 2026-12-17 22:55. -->
+<!-- Created: 2026-12-17 00:55 (Australia/Brisbane). Revised: 2026-12-17 12:40. Mirrors the assess_church_health prompt in the GHC Trends MCP server. Description quoted 2026-12-17 18:30. Renamed with ghc- prefix 2026-12-17 22:55. Revised 2026-12-31 23:13 (Australia/Brisbane): analyst notes, key measures tool and lifecycle phase.  Revised: 2027-01-01 11:13 (indicator wording, 1.3.0). -->
 
 # Assess church health
 
@@ -15,13 +15,13 @@ The data is weekly; week_date is the Sunday. The year is the 364 days ending on 
 - Call get_churches_manifest first; confirm the church and note its last data date. If the period runs past it, say so and use the weeks that exist. A week later than the last data date does not exist yet; do not treat it as zero. The last data date can be a coming Sunday, for the week in progress; a week dated after the period's end date is not included, so say so if it applies.
 - Use get_church_metrics_statistics with a metric_regex to see which metrics exist before fetching weekly values with get_church_metrics_data. Do not call get_metrics_manifest unfiltered.
 - Missing weeks are not zero. Say how many weeks had data.
-- Service Attendance* are weekly headcounts. People, Members, Group People, Volunteers, Category* and Department* are snapshots: use the average or latest value, never a sum.
+- Apply the analyst notes in the GHC Trends server instructions (seasons, data cautions, facets, style).
 - State the church, the metric names, the weeks used and the last data date in the answer.
 
 ## Task
 Assess church health for the past year, focusing on how new people arrive and connect.
 
-Facets: Fresh, Fresher, Freshest and Recent mean people added to the database in the past 3 years, 2 years, 1 year and 3 months. Compare a facet with the same facet of People to get the share of that group who reached a step.
+Compare a facet (Fresh, Fresher, Freshest, Recent) with the same facet of People to get the share of that group who reached a step.
 
 Gather (skip any metric that does not exist for this church, and say so):
 - Attendance base: average Service Attendance, and adult and student attendance (Service Attendance minus Service Attendance Children where Children is recorded; say which was used). Use adult and student attendance as the denominator for the groups, serving and professions ratios.
@@ -34,4 +34,4 @@ Gather (skip any metric that does not exist for this church, and say so):
 - Only if the church records individual attendance: People - First Visit, Second Visit and THird Visit (spelled that way) with their Weeks series, Service Regularity Fresh, and Service Counts (Weeks Attended: 1-4) Fresh.
 
 ## Report
-A short table of each indicator with its value and the weeks used, then what looks strong, what looks weak and what cannot be assessed from Trends. If the reference-source tools (list_reference_sources, get_reference_source) or resources are available, check them for benchmarks and attribute each figure to its true source; otherwise do not quote benchmarks. End with the other data that would be needed (for example how many first-time guests returned, contact-capture rate, follow-up timing, exit reasons).
+A short table of each indicator with its value and the weeks used, then what looks strong, what looks weak and what cannot be assessed from Trends. If the reference-source tools (list_reference_sources, get_reference_source) or resources are available, check them for figures and attribute each to its true source, as a rough indicator of direction and not a pass mark; otherwise do not quote figures. Then call list_key_metrics for key measures the list above does not cover, and say which phase of the Unstuck lifecycle the pattern suggests. End with the other data that would be needed (for example how many first-time guests returned, contact-capture rate, follow-up timing, exit reasons).

@@ -2,7 +2,7 @@
 name: ghc-visitor-report
 description: "Write a short report on how well a church welcomes and integrates new people from GHC Trends data: overall health, trend against last quarter and the same quarter last year, and three actions."
 ---
-<!-- Created: 2026-12-17 00:55 (Australia/Brisbane). Revised: 2026-12-17 12:40. Mirrors the visitor_integration_report prompt in the GHC Trends MCP server. Description quoted 2026-12-17 18:30. Renamed with ghc- prefix 2026-12-17 22:55. -->
+<!-- Created: 2026-12-17 00:55 (Australia/Brisbane). Revised: 2026-12-17 12:40. Mirrors the visitor_integration_report prompt in the GHC Trends MCP server. Description quoted 2026-12-17 18:30. Renamed with ghc- prefix 2026-12-17 22:55. Revised 2026-12-31 23:13 (Australia/Brisbane): analyst notes, key measures tool and lifecycle phase. Visit counts optional 2026-12-31 23:57.  Revised: 2027-01-01 11:13 (indicator wording, 1.3.0). -->
 
 # Visitor and integration report
 
@@ -24,8 +24,8 @@ Write a short report on the health of the church's visitor, welcoming and integr
 - If get_church_metrics_statistics returns no rows, use get_church_metrics_data and work out the figures from the weekly values; say so in the data notes.
 - Do not call get_metrics_manifest unfiltered. Check a metric exists before relying on it, and say when one is missing.
 - Snapshots (People, Members, Group People, Volunteers and their Fresh facets) use the median of the weeks, because a few weeks can spike. Flows (People - Added, Members - Added, Group People - Added, Serving - Added, Members - Lost) are summed over the weeks recorded. Service Attendance is an average of the weekly headcounts.
-- Facets by date added: Fresh = 3 years, Fresher = 2 years, Freshest = 1 year, Recent = 3 months. They may start only in 2026, so a year-ago figure may not exist; say so.
-- Quote no benchmark values. Compare with reference documents only if the reference tools (list_reference_sources, get_reference_source) or resources are available, and attribute each figure to its true source.
+- Facets may start only in 2026, so a year-ago figure may not exist; say so. Apply the analyst notes in the GHC Trends server instructions (seasons, data cautions, facets, style).
+- Quote no figures from memory. Compare with reference documents only if the reference tools (list_reference_sources, get_reference_source) or resources are available, and attribute each figure to its true source as a rough indicator and not a pass mark.
 
 ## Gather, for each of the three quarters
 - Service Attendance, Service Attendance Adults and Service Attendance Children (averages).
@@ -36,7 +36,7 @@ Write a short report on the health of the church's visitor, welcoming and integr
 
 Also, for the year: People - Added (sum), Members - Lost and Members - Added (sums), and Members at the start and end.
 
-Include People - First Visit, Second Visit and THird Visit (spelled that way), with their Weeks series, only if the church has them; otherwise note that the front door cannot be seen.
+Include People - First Visit, Second Visit and THird Visit (spelled that way), with their Weeks series, only if the church has them (many do not record individual attendance); otherwise rely on People - Added and the Recent and Freshest facets.
 
 Do not use Service Attendance Guests unless it is recorded consistently (it is a headcount, not unique people); if it is only 1 to 5 a week, say so and leave it out.
 
